@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="https://www.dita-ot.org/project">
+  <deliverable name="User Guide HTML" id="html">
+    <context>
+      <input href="sample.ditamap"/>
+    </context>
+    <output href="out-html"/>
+    <publication transtype="html5"/>
+  </deliverable>
+  <deliverable name="User Guide PDF" id="pdf">
+    <context>
+      <input href="sample.ditamap"/>
+    </context>
+    <output href="out-pdf"/>
+    <publication transtype="pdf"/>
+  </deliverable>
+</project>
